@@ -33,6 +33,8 @@
     "build": "tsdown",
     "typecheck": "tsc --project tsconfig.json",
     "test": "vitest run",
+    "ribbon:build": "node ribbon-box/build.mjs",
+    "test:ribbon": "node --test ribbon-box/ribbon.test.mjs",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "test:browser": "node scripts/browser-smoke.mjs",
